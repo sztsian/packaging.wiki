@@ -21,8 +21,8 @@
 * lximage-qt 	0.14.1 	2019-02-25 	released
 * lxqt-about 		0.14.1 	2019-02-25 	released
 * lxqt-admin 		0.14.1 	2019-02-25 	released
-* lxqt-archiver 					not release-ready
-* lxqt-config 		0.14.1 	2019-02-24 	released
+* lxqt-archiver 	0.15.0
+* lxqt-config 	 		0.14.1 	2019-02-24 	released
 * lxqt-connman-applet 					not release-ready
 * lxqt-globalkeys 		0.14.1 	2019-02-24 	released
 * lxqt-notificationd 		0.14.1 	2019-02-25 	released
