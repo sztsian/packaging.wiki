@@ -6,15 +6,15 @@
 * libqtxdg 	3.3.1 	2019-02-24 	released
 * menu-cache (only if you are bootstraping. It depends on libfm-extra)
 * qps (not in Fedora)
-* screengrab (not in Fedora)
-* sddm-config-editor 	(not in Fedora)
-* lxqt-wm-integration 	(not in Fedora)
+* screengrab (not for Fedora)
+* sddm-config-editor 	(not for Fedora)
+* lxqt-wm-integration 	(not for Fedora)
 # II 					
 * libfm (full version, and possible rebuild menu-cache against the full libfm)
 * liblxqt 		0.14.1 	2019-02-24 	released
 * libsysstat 	0.4.2 	2019-01-25 	released
 # III 					
-* compton-conf  (not in Fedora)
+* compton-conf  (not for Fedora)
 * libfm-qt 	0.14.1 	2019-02-24 	released
 * lxqt-themes 	0.14.0 	2019-01-25 	released
 * obconf-qt 	0.14.1 	2019-02-25 	released
