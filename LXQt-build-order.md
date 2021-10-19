@@ -1,7 +1,13 @@
-* Package 	Issues 	Version 	Rel.-Date 	State
+Packages in the same chapter can be built in parallel.
+
+# Bootstrap
+1. libfm-extra
+1. menu-cache
+1. Then build the full libfm
+
 # 0 					
 * lxqt-build-tools 		0.6.0 	2019-01-25 	released
-* libfm (only if you need to bootstrap. Compile libfm-extra only)
+
 # I 					
 * libqtxdg 	3.3.1 	2019-02-24 	released
 * menu-cache (only if you are bootstraping. It depends on libfm-extra)
