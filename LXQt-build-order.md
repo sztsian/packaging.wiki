@@ -37,13 +37,13 @@ Packages in the same chapter can be built in parallel.
 * lxqt-notificationd 		0.14.1 	2019-02-25 	released
 * lxqt-openssh-askpass 		0.14.1 	2019-02-25 	released
 * lxqt-policykit 		0.14.1 	2019-02-25 	released
-* lxqt-powermanagement 		0.14.1 	2019-02-25 	released
 * lxqt-qtplugin 		0.14.0 	2019-01-25 	released
 * lxqt-session 		0.14.1 	2019-02-25 	released
 * lxqt-sudo 		0.14.1 	2019-02-24 	released
 * pcmanfm-qt 	0.14.1 	2019-02-24 	released
 * qterminal 	0.14.1 	2019-02-25 	released
-# V 					
+# V 	
+* lxqt-powermanagement 		0.14.1 	2019-02-25 	released				
 * lxqt-panel 		0.14.1 	2019-02-25 	released
 * lxqt-runner 		0.14.1 	2019-02-24 	released
 # THIRD PARTY 					
