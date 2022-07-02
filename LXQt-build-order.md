@@ -26,7 +26,8 @@ Packages in the same chapter can be built in parallel.
 * obconf-qt 	0.14.1 	2019-02-25 	released
 * pavucontrol-qt 	0.14.1 	2019-02-25 	released
 * qtermwidget 	0.14.1 	2019-02-25 	released
-# IV 					
+# IV
+* xdg-desktop-portal-lxqt
 * lximage-qt 	0.14.1 	2019-02-25 	released
 * lxqt-about 		0.14.1 	2019-02-25 	released
 * lxqt-admin 		0.14.1 	2019-02-25 	released
