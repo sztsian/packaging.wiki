@@ -23,14 +23,13 @@ Packages in the same chapter can be built in parallel.
 * obconf-qt
 * pavucontrol-qt
 * qtermwidget
-
-* lxqt-config
 # IV
 * xdg-desktop-portal-lxqt
 * lximage-qt
 * lxqt-about
 * lxqt-admin
 * lxqt-archiver
+* lxqt-config
 * lxqt-connman-applet 	not release-ready
 * lxqt-globalkeys
 * lxqt-notificationd
