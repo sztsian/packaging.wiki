@@ -18,6 +18,7 @@ Packages in the same chapter can be built in parallel.
 * libsysstat
 # III
 * compton-conf  (not for Fedora)
+* qtxdg-tools
 * libfm-qt
 * lxqt-themes
 * obconf-qt
