@@ -16,6 +16,7 @@ Packages in the same chapter can be built in parallel.
 * libfm (full version, and possible rebuild menu-cache against the full libfm)
 * liblxqt
 * libsysstat
+* lxqt-menu-data (since 1.4.0)
 # III
 * compton-conf  (not for Fedora)
 * qtxdg-tools
